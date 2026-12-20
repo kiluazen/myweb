@@ -248,39 +248,6 @@
    "h": 1704
   },
   {
-   "slug": "melonhabit",
-   "name": "MelonHabit",
-   "shot": "melonhabit",
-   "line": "A skin selfie diary inside ChatGPT.",
-   "tiles": [
-    {
-     "value": "11",
-     "label": "users"
-    },
-    {
-     "value": "1",
-     "label": "active this week"
-    },
-    {
-     "value": "2",
-     "label": "new this week"
-    }
-   ],
-   "note": null,
-   "links": [
-    {
-     "label": "Website",
-     "href": "https://melonhabit.autark.sh"
-    },
-    {
-     "label": "ChatGPT",
-     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6744fe1ec8191a104ac1a6f85a76a"
-    }
-   ],
-   "w": 786,
-   "h": 1704
-  },
-  {
    "slug": "offload",
    "name": "Offload",
    "shot": "offload",
@@ -357,16 +324,6 @@
    "href": "https://corkboard.kushalsm.com",
    "w": 240,
    "h": 122
-  },
-  {
-   "slug": "peps",
-   "name": "Peps",
-   "shot": "peps",
-   "line": "A GLP-1 shot and weight journal. Rejected by ChatGPT review.",
-   "status": "",
-   "href": "https://peps.autark.sh",
-   "w": 786,
-   "h": 1704
   },
   {
    "slug": "stylo",

@@ -93,7 +93,7 @@ export default function ProductsUsage() {
           <h2 id="no-users" className="font-[Sora] text-[1.4rem] font-bold">
             Built, no users yet
           </h2>
-          <ul className="mt-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+          <ul className="mt-5 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
             {data.zero.map((z) => (
               <li key={z.slug} id={z.slug} className="bg-[#DFD7CF] rounded-xl p-6 border border-[#DA95DE] flex items-center gap-4">
                 <img
