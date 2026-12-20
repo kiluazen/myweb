@@ -1,0 +1,392 @@
+{
+ "asOf": "20 Dec 2026",
+ "summary": {
+  "accounts": "1,314",
+  "active7": "60",
+  "new7": "67",
+  "products": 6
+ },
+ "cards": [
+  {
+   "slug": "nexus",
+   "name": "Nexus",
+   "shot": "nexus",
+   "line": "Calorie and workout tracker inside ChatGPT and Claude.",
+   "tiles": [
+    {
+     "value": "835",
+     "label": "users"
+    },
+    {
+     "value": "47",
+     "label": "active this week"
+    },
+    {
+     "value": "34",
+     "label": "new this week"
+    }
+   ],
+   "note": "561 food entries logged this week. 1 paying user, $8 so far.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://nexus.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6a493b5778c48191a691705785c6feba"
+    },
+    {
+     "label": "Claude",
+     "href": "https://claude.ai/directory/nexus-fitness"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/nexus.plugin/"
+    },
+    {
+     "label": "YouTube",
+     "href": "https://www.youtube.com/@kushalsm229"
+    }
+   ],
+   "w": 520,
+   "h": 1333
+  },
+  {
+   "slug": "coffeetable",
+   "name": "Coffeetable",
+   "shot": "coffeetable",
+   "line": "Read real books and your own EPUBs inside ChatGPT and Claude.",
+   "tiles": [
+    {
+     "value": "418",
+     "label": "users"
+    },
+    {
+     "value": "5",
+     "label": "active this week"
+    },
+    {
+     "value": "16",
+     "label": "new this week"
+    }
+   ],
+   "note": "4 readings this week.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://coffeetable.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6a55263481d08191bc9d4f3968ea5318"
+    },
+    {
+     "label": "Claude",
+     "href": "https://claude.ai/directory/2e0a2957-85ba-4631-ab66-fdc59ea785e4"
+    }
+   ],
+   "w": 520,
+   "h": 1333
+  },
+  {
+   "slug": "ghost",
+   "name": "Ghost",
+   "shot": "ghost",
+   "wide": true,
+   "line": "A Mac app by the notch that keeps you off distractions.",
+   "tiles": [
+    {
+     "value": "3",
+     "label": "users"
+    }
+   ],
+   "note": null,
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://ghost.kushalsm.com"
+    }
+   ],
+   "w": 706,
+   "h": 300
+  },
+  {
+   "slug": "onward",
+   "name": "Onward",
+   "shot": "onward",
+   "line": "An endless puzzle feed inside ChatGPT.",
+   "tiles": [
+    {
+     "value": "4",
+     "label": "users"
+    },
+    {
+     "value": "1",
+     "label": "active this week"
+    },
+    {
+     "value": "1",
+     "label": "new this week"
+    }
+   ],
+   "note": "180 puzzles played so far, all by one player.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://onward.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6b1583e7374c8191855b0cb1054f1d16"
+    }
+   ],
+   "w": 520,
+   "h": 1129
+  },
+  {
+   "slug": "anatomy",
+   "name": "Anatomy",
+   "shot": "anatomy",
+   "line": "The human body in 3D, right in the ChatGPT chat.",
+   "tiles": [
+    {
+     "value": "1,185",
+     "label": "anonymous users"
+    },
+    {
+     "value": "199",
+     "label": "active this week"
+    },
+    {
+     "value": "183",
+     "label": "new this week"
+    }
+   ],
+   "note": "Counted as anonymous browsers: the app has no sign-in.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://anatomy.autark.sh"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ab94f51b52881918e4376bd75bb5153"
+    }
+   ],
+   "w": 520,
+   "h": 1333
+  },
+  {
+   "slug": "chrome-relay",
+   "name": "Chrome Relay",
+   "shot": "chrome-relay",
+   "line": "Lets coding agents drive your real Chrome.",
+   "tiles": [
+    {
+     "value": "474",
+     "label": "Chrome Web Store users"
+    },
+    {
+     "value": "351",
+     "label": "npm downloads this week"
+    }
+   ],
+   "note": "No usage tracking, so no active count.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://chrome-relay.kushalsm.com"
+    },
+    {
+     "label": "Chrome Web Store",
+     "href": "https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb"
+    },
+    {
+     "label": "npm",
+     "href": "https://www.npmjs.com/package/chrome-relay"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/kiluazen/chrome-relay"
+    }
+   ],
+   "w": 520,
+   "h": 1125
+  },
+  {
+   "slug": "callme",
+   "name": "callme",
+   "shot": "callme",
+   "line": "Steve, an AI voice, calls you on a late night walk home.",
+   "tiles": [
+    {
+     "value": "42",
+     "label": "users"
+    },
+    {
+     "value": "5",
+     "label": "active this week"
+    },
+    {
+     "value": "13",
+     "label": "new this week"
+    }
+   ],
+   "note": "7 calls this week.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://callme.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ac154833be481919f0d2755061ff957"
+    }
+   ],
+   "w": 520,
+   "h": 1333
+  },
+  {
+   "slug": "melonhabit",
+   "name": "MelonHabit",
+   "shot": "melonhabit",
+   "line": "A skin selfie diary inside ChatGPT.",
+   "tiles": [
+    {
+     "value": "11",
+     "label": "users"
+    },
+    {
+     "value": "1",
+     "label": "active this week"
+    },
+    {
+     "value": "2",
+     "label": "new this week"
+    }
+   ],
+   "note": null,
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://melonhabit.autark.sh"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6744fe1ec8191a104ac1a6f85a76a"
+    }
+   ],
+   "w": 520,
+   "h": 1333
+  },
+  {
+   "slug": "offload",
+   "name": "Offload",
+   "shot": "offload",
+   "line": "To-dos, notes and voice notes inside ChatGPT.",
+   "tiles": [
+    {
+     "value": "4",
+     "label": "users"
+    },
+    {
+     "value": "1",
+     "label": "active this week"
+    },
+    {
+     "value": "1",
+     "label": "new this week"
+    }
+   ],
+   "note": "No notes saved by users yet.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://offload.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6b1581d88af481919f5d133e92703529"
+    }
+   ],
+   "w": 520,
+   "h": 1131
+  },
+  {
+   "slug": "rue",
+   "name": "rue",
+   "shot": "rue",
+   "line": "A health agent you text on iMessage and WhatsApp. Paused since 8 Dec.",
+   "tiles": [
+    {
+     "value": "6",
+     "label": "users"
+    },
+    {
+     "value": "0",
+     "label": "active this week"
+    },
+    {
+     "value": "0",
+     "label": "new this week"
+    }
+   ],
+   "note": "Paused since 8 Dec.",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://rue.kushalsm.com"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/ruehealth.1/"
+    }
+   ],
+   "w": 520,
+   "h": 924
+  }
+ ],
+ "zero": [
+  {
+   "slug": "corkboard",
+   "name": "Corkboard",
+   "shot": "corkboard",
+   "line": "A moodboard ChatGPT can see and draw into. In ChatGPT review.",
+   "status": "",
+   "href": "https://corkboard.kushalsm.com",
+   "w": 240,
+   "h": 122
+  },
+  {
+   "slug": "peps",
+   "name": "Peps",
+   "shot": "peps",
+   "line": "A GLP-1 shot and weight journal. Rejected by ChatGPT review.",
+   "status": "",
+   "href": "https://peps.autark.sh",
+   "w": 240,
+   "h": 615
+  },
+  {
+   "slug": "stylo",
+   "name": "styló",
+   "shot": "stylo",
+   "line": "Pen on paper, words to your AI agents. Waitlist open.",
+   "status": "",
+   "href": "https://stylo.kushalsm.com",
+   "w": 240,
+   "h": 519
+  },
+  {
+   "slug": "pinn",
+   "name": "pinn",
+   "shot": "pinn",
+   "line": "Your Pinterest boards inside ChatGPT. Waiting on Pinterest approval.",
+   "status": "",
+   "href": "https://pinn.kushalsm.com",
+   "w": 240,
+   "h": 456
+  }
+ ]
+}
