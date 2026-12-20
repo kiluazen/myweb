@@ -1,0 +1,447 @@
+{
+ "asOf": "20 Dec 2026, 18:00 IST",
+ "summary": {
+  "accounts": "1,320",
+  "active7": "60",
+  "new7": "67",
+  "products": 7,
+  "anatomyBrowsers": "1,185",
+  "anatomyActive7": "199",
+  "relayUsers": "474",
+  "paying": 1,
+  "revenue": "$8"
+ },
+ "cards": [
+  {
+   "slug": "anatomy",
+   "name": "Anatomy",
+   "shot": "anatomy",
+   "shotCaption": "In ChatGPT",
+   "line": "Ask ChatGPT about a muscle or a bone and a 3D body opens right in the chat.",
+   "tiles": [
+    {
+     "value": "1,185",
+     "label": "browsers since 15 Oct"
+    },
+    {
+     "value": "199",
+     "label": "active browsers, 7 days"
+    },
+    {
+     "value": "183",
+     "label": "new browsers, 7 days"
+    },
+    {
+     "value": "606",
+     "label": "3D views opened, 7 days"
+    }
+   ],
+   "more": [
+    "1,588 tool calls in 7 days, from 32 countries in 30 days.",
+    "The listed app has no sign-in, so these are anonymous browsers, not people. One person on two devices counts twice."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://anatomy.autark.sh"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ab94f51b52881918e4376bd75bb5153"
+    }
+   ],
+   "source": "Anatomy's telemetry database",
+   "status": "Live in the ChatGPT app directory"
+  },
+  {
+   "slug": "nexus",
+   "name": "Nexus",
+   "shot": "nexus",
+   "shotCaption": "In ChatGPT",
+   "line": "Calorie and workout tracker. Tell ChatGPT or Claude what you ate or lifted and Nexus keeps the log.",
+   "tiles": [
+    {
+     "value": "835",
+     "label": "accounts"
+    },
+    {
+     "value": "47",
+     "label": "active, 7 days"
+    },
+    {
+     "value": "34",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "561",
+     "label": "meals logged, 7 days"
+    }
+   ],
+   "more": [
+    "209 workout exercises and 21 weigh-ins logged in 7 days.",
+    "Active this week: 33 on ChatGPT, 14 on Claude.",
+    "Paying: 1 person, $8 so far.",
+    "Instagram @nexus.plugin: 13 followers, 92 posts."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://nexus.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6a493b5778c48191a691705785c6feba"
+    },
+    {
+     "label": "Claude connector",
+     "href": "https://claude.ai/directory/nexus-fitness"
+    },
+    {
+     "label": "Instagram @nexus.plugin",
+     "href": "https://www.instagram.com/nexus.plugin/"
+    },
+    {
+     "label": "YouTube Shorts",
+     "href": "https://www.youtube.com/@kushalsm229"
+    }
+   ],
+   "source": "Nexus production database",
+   "status": "Live in the ChatGPT and Claude directories"
+  },
+  {
+   "slug": "chrome-relay",
+   "name": "Chrome Relay",
+   "shot": "chrome-relay",
+   "shotCaption": "Website",
+   "line": "A CLI and Chrome extension that let coding agents drive the Chrome you are already signed into.",
+   "tiles": [
+    {
+     "value": "474",
+     "label": "Chrome Web Store users"
+    },
+    {
+     "value": "351",
+     "label": "npm downloads, 7 days"
+    },
+    {
+     "value": "789",
+     "label": "npm downloads, 30 days"
+    },
+    {
+     "value": "95",
+     "label": "email sign-ups, all time"
+    }
+   ],
+   "more": [
+    "No telemetry in the extension or the CLI, so there is no active count. The user number is Google's; npm downloads include bots and CI."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://chrome-relay.kushalsm.com"
+    },
+    {
+     "label": "Chrome Web Store",
+     "href": "https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb"
+    },
+    {
+     "label": "npm",
+     "href": "https://www.npmjs.com/package/chrome-relay"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/kiluazen/chrome-relay"
+    }
+   ],
+   "source": "Chrome Web Store, npm and the landing page sign-ups",
+   "status": "Live on the Chrome Web Store and npm"
+  },
+  {
+   "slug": "coffeetable",
+   "name": "Coffeetable",
+   "shot": "coffeetable",
+   "shotCaption": "In ChatGPT",
+   "line": "Real book pages, and your own EPUBs, in a reader inside ChatGPT and Claude.",
+   "tiles": [
+    {
+     "value": "418",
+     "label": "accounts"
+    },
+    {
+     "value": "5",
+     "label": "active, 7 days"
+    },
+    {
+     "value": "16",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "4",
+     "label": "readings, 7 days"
+    }
+   ],
+   "more": [
+    "159 readings all time. 3 EPUBs uploaded by readers."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://coffeetable.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6a55263481d08191bc9d4f3968ea5318"
+    },
+    {
+     "label": "Claude connector",
+     "href": "https://claude.ai/directory/2e0a2957-85ba-4631-ab66-fdc59ea785e4"
+    }
+   ],
+   "source": "Coffeetable production databases",
+   "status": "Live in the ChatGPT and Claude directories"
+  },
+  {
+   "slug": "callme",
+   "name": "callme",
+   "shot": "callme",
+   "shotCaption": "In ChatGPT",
+   "line": "Ask ChatGPT for a call and Steve, an AI voice, keeps you company on a late night walk home.",
+   "tiles": [
+    {
+     "value": "42",
+     "label": "accounts"
+    },
+    {
+     "value": "5",
+     "label": "called, 7 days"
+    },
+    {
+     "value": "13",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "7",
+     "label": "calls, 7 days"
+    }
+   ],
+   "more": [
+    "14 calls since the first one on 2 Dec."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://callme.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ac154833be481919f0d2755061ff957"
+    }
+   ],
+   "source": "callme production database",
+   "status": "Live in the ChatGPT app directory"
+  },
+  {
+   "slug": "melonhabit",
+   "name": "MelonHabit",
+   "shot": "melonhabit",
+   "shotCaption": "Website",
+   "line": "A skin diary you keep by talking to ChatGPT: a selfie and how your skin feels today.",
+   "tiles": [
+    {
+     "value": "11",
+     "label": "accounts"
+    },
+    {
+     "value": "1",
+     "label": "active, 7 days"
+    },
+    {
+     "value": "2",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "3",
+     "label": "selfies, 7 days"
+    }
+   ],
+   "more": [
+    "10 diary entries and 12 selfies all time."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://melonhabit.autark.sh"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6744fe1ec8191a104ac1a6f85a76a"
+    }
+   ],
+   "source": "MelonHabit production database",
+   "status": "Live in the ChatGPT app directory"
+  },
+  {
+   "slug": "onward",
+   "name": "Onward",
+   "shot": "onward",
+   "shotCaption": "Website",
+   "line": "An endless puzzle feed inside ChatGPT. ChatGPT gives one hint, never the answer.",
+   "tiles": [
+    {
+     "value": "4",
+     "label": "accounts"
+    },
+    {
+     "value": "1",
+     "label": "active, 7 days"
+    },
+    {
+     "value": "1",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "12",
+     "label": "puzzles, 7 days"
+    }
+   ],
+   "more": [
+    "180 puzzles played and 172 solved, all by one player."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://onward.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6b1583e7374c8191855b0cb1054f1d16"
+    }
+   ],
+   "source": "Onward production database",
+   "status": "Live in the ChatGPT app directory"
+  },
+  {
+   "slug": "offload",
+   "name": "Offload",
+   "shot": "offload",
+   "shotCaption": "Website",
+   "line": "To-dos, notes and voice notes you keep by telling ChatGPT what is on your mind.",
+   "tiles": [
+    {
+     "value": "4",
+     "label": "accounts"
+    },
+    {
+     "value": "1",
+     "label": "active, 7 days"
+    },
+    {
+     "value": "1",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "0",
+     "label": "items saved, all time"
+    }
+   ],
+   "more": [
+    "Listed in ChatGPT since 9 Dec. The one active person searched an empty list."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://offload.kushalsm.com"
+    },
+    {
+     "label": "ChatGPT app",
+     "href": "https://chatgpt.com/plugins/plugin_asdk_app_6b1581d88af481919f5d133e92703529"
+    }
+   ],
+   "source": "Offload production database",
+   "status": "Live in the ChatGPT app directory"
+  },
+  {
+   "slug": "rue",
+   "name": "rue",
+   "shot": "rue",
+   "shotCaption": "Website",
+   "line": "A health agent you text on iMessage and WhatsApp, for skincare and fitness.",
+   "tiles": [
+    {
+     "value": "6",
+     "label": "people texted rue"
+    },
+    {
+     "value": "0",
+     "label": "texted, 7 days"
+    },
+    {
+     "value": "0",
+     "label": "new, 7 days"
+    },
+    {
+     "value": "89",
+     "label": "texts and photos, all time"
+    }
+   ],
+   "more": [
+    "Paused since 8 Dec. The last text from a real person was on 3 Dec.",
+    "Instagram @ruehealth.1: 11 followers, 6 posts."
+   ],
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://rue.kushalsm.com"
+    },
+    {
+     "label": "Instagram @ruehealth.1",
+     "href": "https://www.instagram.com/ruehealth.1/"
+    }
+   ],
+   "source": "rue's message records",
+   "status": "Paused since 8 Dec"
+  }
+ ],
+ "zero": [
+  {
+   "slug": "ghost",
+   "name": "Ghost",
+   "shot": "ghost",
+   "line": "A Mac focus agent by the notch that blocks distractions and nudges you back to your list.",
+   "status": "Mac app, download on the site. I am its only user. 5 Mac downloads so far, none became an account.",
+   "href": "https://ghost.kushalsm.com"
+  },
+  {
+   "slug": "corkboard",
+   "name": "Corkboard",
+   "shot": "corkboard",
+   "line": "A moodboard ChatGPT can see and draw into, with your Pinterest boards.",
+   "status": "In ChatGPT app review since 13 Dec. Only me and the reviewer have used it.",
+   "href": "https://corkboard.kushalsm.com"
+  },
+  {
+   "slug": "peps",
+   "name": "Peps",
+   "shot": "peps",
+   "line": "A GLP-1 shot and weight journal inside ChatGPT.",
+   "status": "Rejected twice from the ChatGPT directory as a healthcare app (Oct and Nov). Only reviewer and test accounts.",
+   "href": "https://peps.autark.sh"
+  },
+  {
+   "slug": "stylo",
+   "name": "styló",
+   "shot": "stylo",
+   "line": "Write with a real pen on paper and your words go to your AI agents.",
+   "status": "Concept stage. Waitlist open, no sign-ups yet.",
+   "href": "https://stylo.kushalsm.com"
+  },
+  {
+   "slug": "pinn",
+   "name": "pinn",
+   "shot": "pinn",
+   "line": "Your Pinterest boards as a scrolling grid inside ChatGPT.",
+   "status": "Waiting on Pinterest API approval, so nobody can sign in yet. No usage data exists.",
+   "href": "https://pinn.kushalsm.com"
+  }
+ ]
+}
