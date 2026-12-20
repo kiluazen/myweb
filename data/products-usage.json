@@ -1,12 +1,13 @@
 {
  "asOf": "20 Dec 2026, 18:00 IST",
  "summary": {
-  "accounts": "1,320",
+  "accounts": "1,314",
   "active7": "60",
   "new7": "67",
-  "products": 7,
+  "products": 6,
   "anatomyBrowsers": "1,185",
   "anatomyActive7": "199",
+  "rueContacts": "6",
   "relayUsers": "474",
   "paying": 1,
   "revenue": "$8"
@@ -21,7 +22,7 @@
    "tiles": [
     {
      "value": "1,185",
-     "label": "browsers since 15 Oct"
+     "label": "browsers since mid October"
     },
     {
      "value": "199",
@@ -37,8 +38,8 @@
     }
    ],
    "more": [
-    "1,588 tool calls in 7 days, from 32 countries in 30 days.",
-    "The listed app has no sign-in, so these are anonymous browsers, not people. One person on two devices counts twice."
+    "1,588 tool calls from 25 countries in 7 days.",
+    "The listed app has no sign-in, so these are anonymous browsers, not people. One person on two devices counts twice, and a few of my own signed-out tests may be in here."
    ],
    "links": [
     {
@@ -74,13 +75,13 @@
     },
     {
      "value": "561",
-     "label": "meals logged, 7 days"
+     "label": "food entries logged, 7 days"
     }
    ],
    "more": [
     "209 workout exercises and 21 weigh-ins logged in 7 days.",
-    "Active this week: 33 on ChatGPT, 14 on Claude.",
-    "Paying: 1 person, $8 so far.",
+    "Active this week by app: 33 used it in ChatGPT, 14 in Claude (someone can use both).",
+    "Paying: 1 person, $8 so far (two $4 monthly payments). Nobody has bought the $8 one-time unlock yet.",
     "Instagram @nexus.plugin: 13 followers, 92 posts."
    ],
    "links": [
@@ -181,7 +182,7 @@
     }
    ],
    "more": [
-    "159 readings all time. 3 EPUBs uploaded by readers."
+    "159 readings by current accounts (signed-out web readings not counted). One reader uploaded 3 EPUBs."
    ],
    "links": [
     {
@@ -213,7 +214,7 @@
     },
     {
      "value": "5",
-     "label": "called, 7 days"
+     "label": "started a call, 7 days"
     },
     {
      "value": "13",
@@ -221,11 +222,11 @@
     },
     {
      "value": "7",
-     "label": "calls, 7 days"
+     "label": "calls started, 7 days"
     }
    ],
    "more": [
-    "14 calls since the first one on 2 Dec."
+    "14 calls started since launch; in 8 of them both the caller and Steve spoke. Nobody has called on a second day yet."
    ],
    "links": [
     {
@@ -369,7 +370,7 @@
    "tiles": [
     {
      "value": "6",
-     "label": "people texted rue"
+     "label": "people texted rue (at least)"
     },
     {
      "value": "0",
@@ -381,7 +382,7 @@
     },
     {
      "value": "89",
-     "label": "texts and photos, all time"
+     "label": "texts and photos in saved chats"
     }
    ],
    "more": [
@@ -408,7 +409,7 @@
    "name": "Ghost",
    "shot": "ghost",
    "line": "A Mac focus agent by the notch that blocks distractions and nudges you back to your list.",
-   "status": "Mac app, download on the site. I am its only user. 5 Mac downloads so far, none became an account.",
+   "status": "Mac app, download on the site. I am its only user. 5 downloads from a Mac browser so far (2 probably mine), none became an account.",
    "href": "https://ghost.kushalsm.com"
   },
   {
@@ -416,7 +417,7 @@
    "name": "Corkboard",
    "shot": "corkboard",
    "line": "A moodboard ChatGPT can see and draw into, with your Pinterest boards.",
-   "status": "In ChatGPT app review since 13 Dec. Only me and the reviewer have used it.",
+   "status": "In ChatGPT app review since 13 Dec. Nobody besides me and the reviewer has connected Pinterest (anonymous sketching on the site is not tracked).",
    "href": "https://corkboard.kushalsm.com"
   },
   {

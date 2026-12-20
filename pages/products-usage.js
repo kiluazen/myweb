@@ -51,7 +51,7 @@ function Card({ c, priority }) {
             height="1000"
             loading={priority ? "eager" : "lazy"}
             decoding="async"
-            className="block w-full h-[340px] md:h-[400px] object-cover object-top"
+            className="block w-full h-[420px] md:h-[440px] object-cover object-top"
           />
         </div>
         <figcaption className="mt-1.5 text-[0.75rem] text-[#777]">{c.shotCaption}</figcaption>
@@ -121,8 +121,8 @@ export default function ProductsUsage() {
           <p className="mt-3 text-[0.9rem] leading-relaxed text-[#333]">
             Summed across the {s.products} products where people sign in (one person on two products counts twice).
             Paying: {s.paying} person, {s.revenue} so far. Not added in: Anatomy has no sign-in ({s.anatomyBrowsers}{" "}
-            anonymous browsers, {s.anatomyActive7} active this week) and Chrome Relay has {s.relayUsers} Chrome Web
-            Store users.
+            anonymous browsers, {s.anatomyActive7} active this week), rue has no accounts ({s.rueContacts} people have
+            texted it) and Chrome Relay has {s.relayUsers} Chrome Web Store users.
           </p>
         </section>
 
@@ -171,9 +171,12 @@ export default function ProductsUsage() {
 
         <section className="mt-10 border-t border-[#E7E3EA] pt-6 text-[0.85rem] leading-relaxed text-[#555]">
           <p>
-            How these are counted: active means someone did the real thing in the product (logged a meal, made a call,
-            played a puzzle, opened a 3D view), not just signed in. Every number comes from a read of the product's own
-            database on {data.asOf}. Older and past work is on the{" "}
+            How these are counted: active means someone did the real thing in the product (logged a meal, started a
+            call, played a puzzle, opened a 3D view), not just signed in. Numbers come from a read of each product's own
+            data on {data.asOf}, with my own, test and reviewer accounts removed. The exceptions: Anatomy has no sign-in,
+            so a few of my signed-out tests may be counted; Chrome Relay's user count is Google's and includes my own
+            installs, and its npm downloads run to 19 Dec; Instagram counts were read from the profiles on 20 Dec.
+            Older and past work is on the{" "}
             <a href="/products" className="underline underline-offset-4" style={{ color: ACCENT }}>
               products page
             </a>
